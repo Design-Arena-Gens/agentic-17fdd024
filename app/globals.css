@@ -1,0 +1,45 @@
+:root {
+  --font-display: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --bg: radial-gradient(circle at top left, #f9d423, #ff4e50);
+  --fg: #101214;
+  --bg-dark: radial-gradient(circle at top left, #1f1c2c, #928dab);
+  --fg-dark: #f5f7fa;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  padding: 0;
+  margin: 0;
+  height: 100%;
+  font-family: var(--font-display);
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--bg);
+  color: var(--fg);
+  transition: background 600ms ease, color 600ms ease;
+}
+
+html[data-theme="dark"] body {
+  background: var(--bg-dark);
+  color: var(--fg-dark);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font: inherit;
+}
